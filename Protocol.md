@@ -2,6 +2,8 @@
 
 This page will explain the details of how the protocol of the Firmware Loader works. 
 
+# Protocol
+
 Order | Size  | Description  |
 |---|---|---|
 1 | bytesPerBurst (1)  | This will send the start Address of the incoming data. E.g. 0x00 will write the incoming data to the beginning of the flash  |
