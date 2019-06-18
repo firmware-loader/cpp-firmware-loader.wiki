@@ -39,6 +39,7 @@ This Method uses a timer of an mcu and a pin to create a serial communication pr
 **Limitations**
 
 * This method will not work within a (external C/C++) loop
+* This method can only be used on AVR microcontrollers
 
 **Description**
 
@@ -58,7 +59,7 @@ This method uses only asm to implement a serial communication
 
 **Limitations**
 
-* ???
+* This method can only be used on AVR microcontrollers
 
 **Description**
 
